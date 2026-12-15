@@ -18,6 +18,7 @@
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
+\usepackage{fontawesome5}
 \input{glyphtounicode}
 
 
@@ -157,7 +158,7 @@
 
     \resumeSubheading
       {Software Engineer}{Remote}
-      {Only Local Tickets}{January 2026 -- May 2026}
+      {Only Local Tickets \href{https://github.com/Nick-Wu5/HistoricalTicketData}{\raisebox{-0.5pt}{\faGithub}}}{January 2026 -- May 2026}
       \resumeItemListStart
         \resumeItem{Boosted customer pricing transparency across all 104 World Cup match pages by building a live ticket price tracker, deployed as an embeddable React (TypeScript) widget that surfaced market trends amid volatile demand.}
         \resumeItem{Scaled pricing coverage to 2,000+ events by building an automated Supabase pipeline that ingests hourly listings, filters invalid tickets, and rolls up history after 14 days to keep queries fast and storage lean.}
@@ -177,13 +178,13 @@
 \section{Projects}
     \resumeSubHeadingListStart
       \resumeProjectHeading
-          {\href{https://github.com/Nick-Wu5/SandSlope}{\textbf{SandSlope}} $|$ \emph{C++, OpenGL, GLSL, CMake, Kinect}}{November 2026 -- December 2026}
+          {\textbf{SandSlope} \href{https://github.com/Nick-Wu5/SandSlope}{\raisebox{-0.5pt}{\faGithub}} $|$ \emph{C++, OpenGL, GLSL, CMake, Kinect}}{November 2026 -- December 2026}
           \resumeItemListStart
             \resumeItem{Built an interactive AR sandbox exhibit that turns sculpted sand into a live ski resort, detecting when visitors finish reshaping the terrain and regenerating runs and skier paths, used by 50+ visitors at a public showcase.}
             \resumeItem{Wrote a C++/OpenGL pipeline that filters Kinect depth per pixel, places base lodges via watershed analysis, routes runs with slope-weighted Dijkstra, and renders it all with custom GLSL shaders.}
           \resumeItemListEnd
       \resumeProjectHeading
-          {\href{https://github.com/Zekepeke/Price-is-right}{\textbf{Price Is Right}} $|$ \emph{Swift, Meta Wearables SDK, Apple Speech, FastAPI}}{StarkHacks Purdue, April 2026}
+          {\textbf{Price Is Right} \href{https://github.com/Zekepeke/Price-is-right}{\raisebox{-0.5pt}{\faGithub}} $|$ \emph{Swift, Meta Wearables SDK, Apple Speech, FastAPI}}{StarkHacks Purdue, April 2026}
           \resumeItemListStart
             \resumeItem{Built a hands-free price checker for Ray-Ban Meta glasses on a team of four that identifies items with Gemini Vision and prices them from eBay listings, so resellers can value thrift finds by voice.}
             \resumeItem{Extended Meta's Wearables SDK iOS app with an on-device voice trigger that hears a phrase through the glasses' mic, snaps a photo, and relays the price back through the glasses' speakers.}
